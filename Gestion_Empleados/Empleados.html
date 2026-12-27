@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Empleados | Softdista</title>
+</head>
+<body data-clave="softdista-empleados" data-nombre="empleado">
+<header>
+    <span class="logo"><span aria-hidden="true">✂</span> SOFTDISTA</span>
+</header>
+<main class="modulo">
+    <p class="etiqueta">MÓDULO DEL SISTEMA</p>
+    <h1>Gestión de empleados</h1>
+
+    <form id="formulario" class="bloque">
+        <fieldset>
+            <legend id="titulo-formulario">Nuevo empleado</legend>
+            <div class="campo">
+                <label for="nombres">Nombres *</label>
+                <span><input id="nombres" name="nombres" required maxlength="60" pattern=".*\S.*"></span>
+            </div>
+            <div class="campo">
+                <label for="apellidos">Apellidos *</label>
+                <span><input id="apellidos" name="apellidos" required maxlength="60" pattern=".*\S.*"></span>
+            </div>
+            <div class="campo">
+                <label for="cedula">Cédula *</label>
+                <span><input id="cedula" name="cedula" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="10 dígitos"></span>
+            </div>
+            <div class="campo">
+                <label for="telefono">Teléfono *</label>
+                <span><input id="telefono" name="telefono" required type="tel" pattern="[0-9]{10}" maxlength="10" title="10 dígitos"></span>
+            </div>
+            <div class="campo">
+                <label for="correo">Correo electrónico *</label>
+                <span><input id="correo" name="correo" required type="email" maxlength="80"></span>
+            </div>
+            <div class="campo">
+                <label for="direccion">Dirección *</label>
+                <span><input id="direccion" name="direccion" required maxlength="120" pattern=".*\S.*"></span>
+            </div>
+            <div class="campo">
+                <label for="nacimiento">Fecha de nacimiento *</label>
+                <span><input id="nacimiento" name="nacimiento" required type="date"></span>
+            </div>
+            <div class="campo">
+                <label for="rol">Rol *</label>
+                <span><input id="rol" name="rol" required list="roles" maxlength="40" pattern=".*\S.*"></span>
+            </div>
+            <div class="campo">
+                <label for="salario">Salario (USD) *</label>
+                <span><input id="salario" name="salario" required type="number" min="0" step="0.01"></span>
+            </div>
+        </fieldset>
+        <datalist id="roles"><option value="Administrador"><option value="Modista"><option value="Ayudante"></datalist>
+<div class="botones">
+            <button class="boton" id="enviar">Guardar</button>
+            <button type="button" class="boton claro" id="cancelar">Limpiar</button>
+        </div>
+    </form>
+
+    <div class="bloque">
+        <h2>Empleados registrados</h2>
+        <div class="campo">
+            <label for="buscar">Buscar por nombre o cédula</label>
+            <span><input id="buscar" type="search"></span>
+        </div>
+        <div class="desplazable">
+            <table>
+                <thead><tr><th>Nombres</th><th>Apellidos</th><th>Cédula</th><th>Rol</th><th>Teléfono</th><th>Acciones</th></tr></thead>
+                <tbody id="lista"></tbody>
+            </table>
+        </div>
+        <output id="aviso"></output>
+    </div>
+    <p class="nota">Prototipo académico. Los datos se guardan solo en este navegador; usa datos de ejemplo.</p>
+</main>
+</body>
+</html>

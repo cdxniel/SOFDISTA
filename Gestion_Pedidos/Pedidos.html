@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pedidos | Softdista</title>
+</head>
+<body>
+<header>
+    <span class="logo"><span aria-hidden="true">✂</span> SOFTDISTA</span>
+</header>
+<main class="modulo">
+    <p class="etiqueta">MÓDULO DEL SISTEMA</p>
+    <h1>Gestión de pedidos</h1>
+
+    <form id="formulario" class="bloque">
+        <fieldset>
+            <legend id="titulo-formulario">Nuevo pedido</legend>
+            <div class="campo">
+                <label for="cliente">Cliente *</label>
+                <span><input id="cliente" name="cliente" required maxlength="80" pattern=".*\S.*" list="clientes"></span>
+            </div>
+            <div class="campo">
+                <label for="empleado">Empleado responsable *</label>
+                <span><input id="empleado" name="empleado" required maxlength="80" pattern=".*\S.*" list="empleados"></span>
+            </div>
+            <div class="campo">
+                <label for="prenda">Prenda *</label>
+                <span><input id="prenda" name="prenda" required maxlength="80" pattern=".*\S.*"></span>
+            </div>
+            <div class="campo">
+                <label for="registro">Fecha de registro *</label>
+                <span><input id="registro" name="registro" required type="date"></span>
+            </div>
+            <div class="campo">
+                <label for="entrega">Fecha de entrega *</label>
+                <span><input id="entrega" name="entrega" required type="date"></span>
+            </div>
+            <div class="campo">
+                <label for="costo">Costo (USD) *</label>
+                <span><input id="costo" name="costo" required type="number" min="0" step="0.01"></span>
+            </div>
+            <div class="campo">
+                <label for="estado">Estado *</label>
+                <span><select id="estado" name="estado"><option>Pendiente</option><option>En confección</option><option>Terminado</option><option>Entregado</option></select></span>
+            </div>
+            <div class="campo ancho">
+                <label for="observaciones">Observaciones</label>
+                <span><textarea id="observaciones" name="observaciones" rows="3" maxlength="300"></textarea></span>
+            </div>
+        </fieldset>
+        <datalist id="clientes"></datalist><datalist id="empleados"></datalist>
+        <div class="botones">
+            <button class="boton" id="enviar">Guardar</button>
+            <button type="button" class="boton claro" id="cancelar">Limpiar</button>
+        </div>
+    </form>
+
+    <div class="bloque">
+        <h2>Pedidos registrados</h2>
+        <div class="campo">
+            <label for="buscar">Buscar por cliente o prenda</label>
+            <span><input id="buscar" type="search"></span>
+        </div>
+        <div class="desplazable">
+            <table>
+                <thead><tr><th>Cliente</th><th>Empleado</th><th>Prenda</th><th>Registro</th><th>Entrega</th><th>Estado</th><th>Costo</th><th>Observaciones</th><th>Acciones</th></tr></thead>
+                <tbody id="lista"></tbody>
+            </table>
+        </div>
+        <output id="aviso"></output>
+    </div>
+    <p class="nota">Prototipo académico. Los datos se guardan solo en este navegador; usa datos de ejemplo.</p>
+</main>
+</body>
+</html>
