@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Materiales | Softdista</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Manrope:wght@800&amp;display=swap">
+    <link rel="stylesheet" href="CSS/materiales.css">
+    <script src="materiales.js" defer></script>
+</head>
+<body data-clave="materiales" data-uno="material">
+    <header>
+        <a class="logo" href="Materiales.html"><span aria-hidden="true">✂</span> SOFTDISTA</a>
+        <nav aria-label="Módulos">
+            <a href="Materiales.html" aria-current="page">Materiales</a>
+        </nav>
+    </header>
+    <main class="modulo">
+        <p class="etiqueta">GESTIÓN DE MATERIALES</p>
+        <h1>Materiales</h1>
+        <p>Registra telas, hilos y otros insumos, y mantén al día sus existencias.</p>
+        <div class="gestion">
+            <div class="tarjeta">
+                <div class="barra">
+                    <input type="search" id="buscar" placeholder="Buscar material..." aria-label="Buscar material">
+                    <button type="button" class="boton" id="nuevo">Añadir material</button>
+                </div>
+                <div class="tabla">
+                    <table>
+                        <thead><tr><th data-c="nombre">Nombre</th><th data-c="tipo">Tipo</th><th data-c="color">Color</th><th data-c="composicion">Composición</th><th data-c="unidad">Unidad</th><th data-c="cantidad">Cantidad</th><th data-c="costo">Costo ($)</th><th data-c="estado">Estado</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <p id="total" role="status"></p>
+            </div>
+            <div class="tarjeta">
+                <form class="ficha">
+                    <h2>Detalles del material</h2>
+                <div class="campo">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="tipo">Tipo *</label>
+                    <select id="tipo" name="tipo" required><option value="">Seleccionar</option><option>Tela</option><option>Hilo</option><option>Botón</option><option>Cierre</option><option>Otro</option></select>
+                </div>
+                <div class="campo">
+                    <label for="color">Color *</label>
+                    <input type="text" id="color" name="color" required>
+                </div>
+                <div class="campo">
+                    <label for="composicion">Composición</label>
+                    <input type="text" id="composicion" name="composicion" >
+                </div>
+                <div class="campo">
+                    <label for="unidad">Unidad de medida *</label>
+                    <select id="unidad" name="unidad" required><option value="">Seleccionar</option><option>Metros</option><option>Unidades</option><option>Rollos</option><option>Conos</option></select>
+                </div>
+                <div class="campo">
+                    <label for="cantidad">Cantidad disponible *</label>
+                    <input type="number" id="cantidad" name="cantidad" required min="0" step="0.01">
+                </div>
+                <div class="campo">
+                    <label for="costo">Costo unitario ($) *</label>
+                    <input type="number" id="costo" name="costo" required min="0" step="0.01">
+                </div>
+                <div class="campo">
+                    <label for="estado">Estado *</label>
+                    <select id="estado" name="estado" required><option value="">Seleccionar</option><option>Disponible</option><option>Stock bajo</option><option>Agotado</option></select>
+                </div>
+                <div class="campo ancho">
+                    <label for="fecha">Fecha de registro</label>
+                    <input type="date" id="fecha" name="fecha" >
+                </div>
+                    <button class="boton" id="guardar">Guardar</button>
+                    <button type="button" class="boton peligro" id="eliminar" disabled>Eliminar</button>
+                    <output class="ancho"></output>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <a class="logo" href="Materiales.html" style="color:#fff"><span aria-hidden="true">✂</span> SOFTDISTA</a>
+            <p>Sistema de gestión para talleres de modistería, del primer pedido a la última puntada.</p>
+        </div>
+        <div>
+            <h2>Módulos</h2>
+            <p><a href="Materiales.html">Materiales</a></p>
+        </div>
+        <div>
+            <h2>Contacto de ejemplo</h2>
+            <p>contacto@softdista.example</p>
+        </div>
+        <p class="copia">2026 Softdista. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

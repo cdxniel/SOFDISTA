@@ -1,0 +1,172 @@
+:root { 
+    --azul: #2257cc; 
+    --oscuro: #112744; 
+    --texto: #44546c; 
+    --suave: #f1f6ff; 
+    --blanco: #fff; 
+    --borde: #dde6f3; 
+}
+* { 
+    box-sizing: border-box; 
+}
+html { 
+    scroll-behavior: smooth; 
+    scroll-padding-top: 5rem; 
+}
+body { 
+    margin: 0; font: 1rem/1.65 "DM Sans", system-ui, sans-serif; 
+    color: var(--texto); background: var(--blanco); 
+}
+h1, h2, h3, .logo { 
+    font-family: Manrope, system-ui, sans-serif; 
+    color: var(--oscuro); 
+    line-height: 1.2; 
+}
+h1 { 
+    font-size: clamp(2rem, 4vw, 2.9rem); 
+    margin: .5rem 0; 
+}
+h1 span { 
+    color: var(--azul); 
+}
+h2 { 
+    font-size: clamp(1.6rem, 3vw, 2.4rem); 
+    margin: .5rem 0; 
+}
+a { 
+    color: var(--azul); 
+    font-weight: 600; 
+    text-decoration: none; 
+}
+ul, ol { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+header { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 1rem; 
+    padding: .8rem 4%; 
+    border-bottom: 1px solid var(--borde); 
+    background: var(--blanco); 
+}
+nav, .acciones { 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 1.5rem; 
+}
+nav a { 
+    color: var(--texto); 
+}
+.logo { 
+    font-weight: 800; 
+    font-size: 1.2rem; 
+}
+.logo span { 
+    display: inline-block; 
+    padding: .1rem .55rem; 
+    background: var(--azul); 
+    color: var(--blanco); 
+    border-radius: .5rem; 
+}
+.boton { 
+    display: inline-block; 
+    border: 1px solid var(--azul); 
+    border-radius: .4rem; 
+    padding: .7rem 1.3rem; 
+    background: var(--azul); 
+    color: var(--blanco); 
+    font: inherit; 
+    font-weight: 700; 
+    cursor: pointer; 
+}
+.claro { 
+    background: var(--blanco); 
+    color: var(--oscuro); 
+    border-color: var(--borde); 
+}
+.etiqueta { 
+    display: inline-block; 
+    margin: 0; 
+    padding: .15rem .8rem; 
+    border-radius: 2rem; 
+    background: #e0edff; 
+    color: #17459f; 
+    font-size: .75rem; 
+    font-weight: 700; 
+}
+footer { 
+    padding: 2.5rem 4%; 
+    background: var(--oscuro); 
+    color: #dbe6f7; 
+}
+footer h2 { 
+    font-size: 1rem; 
+    color: var(--blanco); 
+}
+footer a { 
+    color: #dbe6f7; 
+}
+.copia { 
+    grid-column: 1 / -1;
+    border-top: 1px solid #365070; 
+    padding-top: 1rem; 
+}
+form { 
+    display: grid; 
+    gap: 1rem; 
+}
+.campo label { 
+    display: block; 
+    font-weight: 700; 
+    color: var(--oscuro); 
+    font-size: .9rem; 
+}
+.campo span { 
+    display: flex; 
+    gap: .3rem; 
+}
+.campo input { 
+    flex: 1; 
+    min-width: 0; 
+    font: inherit; 
+    padding: .7rem; 
+    border: 1px solid #7788a3; 
+    border-radius: .4rem; 
+}
+.campo input:user-invalid { 
+    border-color: #c62828; 
+}
+:focus-visible { 
+    outline: 3px solid #e59a00; 
+    outline-offset: 2px; 
+}
+footer { display: grid; gap: 1rem; }
+body { background: var(--suave); }
+nav a[aria-current] { color: var(--azul); border-bottom: 3px solid var(--azul); }
+.modulo { max-width: 80rem; margin: auto; padding: 2rem 4%; }
+.gestion { display: grid; gap: 1.5rem; align-items: start; }
+.tarjeta { background: var(--blanco); border: 1px solid var(--borde); border-radius: .9rem; padding: 1.4rem; min-width: 0; }
+.barra { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.barra input { flex: 1; min-width: 12rem; }
+.barra input, .campo select, .campo textarea { font: inherit; padding: .7rem; border: 1px solid #7788a3; border-radius: .4rem; background: var(--blanco); }
+.campo select, .campo textarea { width: 100%; }
+.campo input { width: 100%; }
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { padding: .7rem; text-align: left; border-bottom: 1px solid var(--borde); white-space: nowrap; }
+th { background: var(--suave); color: var(--oscuro); }
+tbody tr { cursor: pointer; }
+tbody tr:hover, tr.activo { background: #e0edff; }
+.ficha { grid-template-columns: 1fr 1fr; }
+.ficha .ancho, .ficha h2 { grid-column: 1 / -1; }
+.ficha h2 { font-size: 1.3rem; }
+.peligro { background: #c62828; border-color: #c62828; }
+.boton:disabled { opacity: .45; cursor: default; }
+#vista { max-width: 100%; max-height: 10rem; border-radius: .7rem; margin-top: .5rem; }
+@media (min-width: 60rem) { .gestion { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+@media (min-width: 40rem) { footer { grid-template-columns: repeat(3, 1fr); } }

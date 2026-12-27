@@ -1,0 +1,85 @@
+// Gestión de materiales y prendas (los datos se guardan en este navegador)
+const $ = s => document.querySelector(s);
+const { clave, uno } = document.body.dataset;
+const form = $('.ficha'), salida = $('output'), foto = $('#foto'), vista = $('#vista');
+const columnas = [...document.querySelectorAll('th')].map(th => th.dataset.c);
+let datos = [], actual = null, imagen = '';
+try { datos = JSON.parse(localStorage.getItem(clave)) || []; } catch {}
+
+function persistir() {
+    try { localStorage.setItem(clave, JSON.stringify(datos)); return true; }
+    catch { return false; }
+}
+
+function pintar() {
+    const texto = $('#buscar').value.toLowerCase();
+    const filas = datos.filter(d => columnas.some(c => String(d[c] || '').toLowerCase().includes(texto)));
+    $('tbody').replaceChildren(...filas.map(d => {
+        const tr = document.createElement('tr');
+        tr.tabIndex = 0;
+        if (d.id === actual) tr.className = 'activo';
+        columnas.forEach(c => tr.insertCell().textContent = d[c] || '—');
+        tr.onclick = () => elegir(d);
+        tr.onkeydown = e => { if (e.key === 'Enter') elegir(d); };
+        return tr;
+    }));
+    $('#total').textContent = filas.length
+        ? `Registros: ${filas.length}`
+        : (datos.length ? 'No hay coincidencias.' : `Aún no hay registros. Completa la ficha para añadir tu primer registro.`);
+}
+
+function mostrarFoto(src) {
+    imagen = src;
+    if (!vista) return;
+    vista.hidden = !src;
+    if (src) vista.src = src; else vista.removeAttribute('src');
+}
+
+function modo(id) {
+    actual = id;
+    $('#guardar').textContent = id ? 'Actualizar' : 'Guardar';
+    $('#eliminar').disabled = !id;
+    $('#eliminar').textContent = 'Eliminar';
+}
+
+function elegir(d) {
+    form.reset();
+    for (const el of form.elements) if (el.name) el.value = d[el.name] || '';
+    mostrarFoto(d.imagen || '');
+    modo(d.id);
+    salida.textContent = '';
+    pintar();
+}
+
+function limpiar() { form.reset(); mostrarFoto(''); modo(null); pintar(); }
+
+$('#nuevo').onclick = () => { limpiar(); salida.textContent = ''; form.querySelector('input').focus(); };
+$('#buscar').oninput = pintar;
+
+form.onsubmit = e => {
+    e.preventDefault();
+    const registro = { ...Object.fromEntries(new FormData(form)), id: actual || Date.now(), imagen };
+    const antes = datos;
+    datos = actual ? datos.map(d => d.id === actual ? registro : d) : [...datos, registro];
+    if (!persistir()) { datos = antes; salida.textContent = 'No se pudo guardar. Prueba con una imagen más pequeña.'; return; }
+    salida.textContent = actual ? 'Cambios guardados.' : 'Registro añadido.';
+    limpiar();
+};
+
+// Eliminar pide un segundo clic para confirmar
+$('#eliminar').onclick = e => {
+    if (e.target.textContent === 'Eliminar') { e.target.textContent = 'Confirmar eliminación'; return; }
+    datos = datos.filter(d => d.id !== actual);
+    persistir();
+    salida.textContent = 'Registro eliminado.';
+    limpiar();
+};
+
+if (foto) foto.onchange = () => {
+    if (!foto.files[0]) return;
+    const lector = new FileReader();
+    lector.onload = () => mostrarFoto(lector.result);
+    lector.readAsDataURL(foto.files[0]);
+};
+
+pintar();
