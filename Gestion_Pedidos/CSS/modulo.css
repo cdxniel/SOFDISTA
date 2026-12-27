@@ -1,0 +1,17 @@
+/* Estilos de Empleados y Clientes; complementan a principal.css */
+.modulo { max-width: 70rem; margin: auto; padding: 2rem 4%; }
+.modulo .bloque { margin: 1.5rem 0; padding: 1.4rem; border: 1px solid var(--borde); border-radius: .9rem; }
+.modulo fieldset { border: 0; padding: 0; }
+.botones { display: flex; flex-wrap: wrap; gap: .8rem; }
+.desplazable { overflow-x: auto; margin-top: 1rem; }
+table { width: 100%; min-width: 45rem; border-collapse: collapse; }
+th, td { padding: .7rem; text-align: left; border-bottom: 1px solid var(--borde); }
+th { background: var(--suave); color: var(--oscuro); }
+td button { font: inherit; margin-right: .4rem; padding: .3rem .6rem; border: 1px solid var(--borde); border-radius: .4rem; background: var(--blanco); cursor: pointer; }
+.eliminar { color: #b3261e; }
+.campo select, .campo textarea { flex: 1; min-width: 0; font: inherit; padding: .7rem; border: 1px solid #7788a3; border-radius: .4rem; background: var(--blanco); }
+@media (min-width: 40rem) { .ancho { grid-column: 1 / -1; } }
+output { display: block; margin-top: .8rem; }
+.modulo section.bloque { padding: 1.4rem; }
+.tarjetas li { overflow-wrap: anywhere; }
+.tarjetas h3 { margin-top: 0; }
