@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+    <html lang="es">
+        <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Inicio | Softdista</title>
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Manrope:wght@800&amp;display=swap">
+            <link rel="stylesheet" href="CSS/principal.css">
+            <script src="app.js" defer></script>
+        </head>
+        <body>
+        <header>
+            <a class="logo" href="Principal.html">
+                <span aria-hidden="true">></span> SOFTDISTA
+            </a>
+            <nav aria-label="Principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#como">¿Cómo funciona?</a>
+                <a href="#caracteristicas">Características</a>
+                <a href="#beneficios">Beneficios</a>
+            </nav>
+            <div class="acciones">
+                <a href="InicioSesion.html">Iniciar sesión</a>
+                <a class="boton" href="Registro.html">Registrarse →</a>
+            </div>
+        </header>
+        <main>
+            <section id="inicio" class="portada azul">
+                <div><p class="etiqueta">SOFTWARE PARA TALLERES DE MODISTERÍA</p>
+                    <h1>Gestiona tu taller de modistería de manera <span>fácil y organizada</span></h1>
+                    <p>Softdista es un sistema de gestión diseñado para optimizar los procesos de un taller de modistería, facilitando el control de materiales, 
+                       la administración de pedidos y el seguimiento de las prendas hasta su entrega final.</p>
+                    <p>
+                        <a class="boton" href="egistro.html">Comenzar ahora →</a> 
+                        <a class="boton claro" href="#que">Conocer más</a>
+                    </p>
+                </div>
+                <div class="foto">
+                    <img src="Imagenes/Modista.png" alt="Modista cosiendo tela azul en una máquina de coser">
+                    <p class="flota arriba">
+                        <strong>Pedido en proceso</strong>
+                        <br>En confección
+                    </p>
+                    <p class="flota abajo">
+                        <strong>Inventario al día</strong>
+                        <br>Telas e hilos
+                    </p>
+                </div>
+            </section>
+            <section id="que">
+                <div class="titulo">
+                    <p class="etiqueta">CONOCE SOFTDISTA</p>
+                    <h2>¿Qué es Softdista?</h2>
+                    <p>Una herramienta digital que centraliza la información y te ayuda a organizar el trabajo diario de tu taller de modistería.</p>
+                </div>
+                <div class="caja">
+                    <div>
+                        <h3>Menos tareas dispersas, más orden</h3>
+                        <p>Reúne en un solo lugar los datos que tu taller necesita, desde el primer pedido hasta la entrega final.</p>
+                    </div>
+                        <ul class="checks">
+                            <li>Desorganización de los pedidos</li>
+                            <li>Falta de control de materiales e inventario</li>
+                            <li>Dificultad para conocer el estado de las prendas</li>
+                            <li>Retrasos en las fechas de entrega</li>
+                            <li>Información de clientes dispersa</li>
+                        </ul>
+                </div>
+            </section>
+            <section id="como" class="azul">
+                <div class="titulo">
+                    <p class="etiqueta">PASO A PASO</p>
+                    <h2>¿Cómo funciona?</h2>
+                    <p>Cuatro pasos para organizar el trabajo de tu taller, del registro del cliente a la entrega de la prenda.</p>
+                </div>
+                    <ol class="tarjetas cuatro">
+                        <li>
+                            <h3>Registro de clientes</h3>
+                            <p>Guarda los datos de tus clientes y mantén organizadas sus preferencias.</p>
+                        </li>
+                        <li>
+                            <h3>Gestión de pedidos</h3>
+                            <p>Registra pedidos, vincúlalos a sus clientes y asigna empleados responsables.</p>
+                        </li>
+                        <li>
+                            <h3>Control de materiales</h3>
+                            <p>Registra telas, hilos y otros insumos. Consulta y actualiza las existencias.</p>
+                        </li>
+                        <li>
+                            <h3>Seguimiento de prendas</h3>
+                            <p>Registra las características de cada prenda y actualiza su estado hasta entregarla.</p>
+                        </li>
+                    </ol>
+            </section>
+            <section id="caracteristicas">
+                <div class="titulo">
+                    <p class="etiqueta">MÓDULOS DEL SISTEMA</p>
+                    <h2>Características principales</h2>
+                    <p>Conoce las herramientas para gestionar clientes, pedidos y materiales sin perder de vista la confección.</p>
+                </div>
+                <ul class="tarjetas">
+                    <li>
+                        <h3>Gestión de clientes</h3>
+                        <p>Organiza nombres, apellidos, cédula, teléfono, correo y dirección en un mismo lugar.</p>
+                    </li>
+                    <li>
+                        <h3>Gestión de pedidos</h3>
+                        <p>Registra y consulta pedidos, clientes, empleados responsables y fechas de entrega.</p>
+                    </li>
+                    <li>
+                        <h3>Gestión de prendas</h3>
+                        <p>Consulta diseños, tipos de prendas, colores, medidas, descripciones y estados.</p>
+                    </li>
+                    <li>
+                        <h3>Control de materiales</h3>
+                        <p>Registra telas e hilos con su color, composición, unidad de medida y cantidad disponible.</p>
+                    </li>
+                    <li>
+                        <h3>Seguimiento de producción</h3>
+                        <p>Controla el avance de cada prenda y consulta en qué etapa de confección se encuentra.</p>
+                    </li>
+                    <li>
+                        <h3>Reportes</h3>
+                        <p>Genera reportes para revisar las operaciones del taller y apoyar la toma de decisiones.</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="beneficios" class="azul">
+                <div class="titulo">
+                    <p class="etiqueta">BENEFICIOS</p>
+                    <h2>Más tiempo para lo que haces mejor</h2>
+                    <p>Una gestión más clara te ayuda a dedicar más atención a la confección y a tus clientes.</p>
+                </div>
+                <ul class="checks dos">
+                    <li>Mejor organización de los pedidos</li>
+                    <li>Mayor control de los materiales disponibles</li>
+                    <li>Reducción de retrasos en la producción</li>
+                    <li>Información centralizada de los clientes</li>
+                    <li>Mejor planificación de las fechas de entrega</li>
+                    <li>Optimización de las actividades del taller</li>
+                </ul>
+            </section>
+            <section>
+                <div class="llamada">
+                    <h2>Organiza tu taller, controla tus pedidos y mejora tu producción con Softdista</h2>
+                    <a class="boton claro" href="Registro.html">Registrarme ahora →</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <a class="logo" href="Principal.html">
+                    <span aria-hidden="true">✂
+                    </span> SOFTDISTA
+                </a>
+                <p>Sistema de gestión para talleres de modistería, del primer pedido a la última puntada.</p>
+            </div>
+            <div>
+                <h2>Explorar</h2>
+                <p>
+                    <a href="#inicio">Inicio</a>
+                    <br>
+                        <a href="#caracteristicas">Características</a>
+                    <br>
+                    <a href="#como">¿Cómo funciona?</a>
+                </p>
+            </div>
+            <div>
+                <h2>Contacto de ejemplo</h2>
+                <p>contacto@softdista.example</p>
+            </div>
+            <p class="copia">2026 Softdista. Todos los derechos reservados.</p>
+        </footer>
+    </body>
+</html>

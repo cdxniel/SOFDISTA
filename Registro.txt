@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registro | Softdista</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Manrope:wght@800&amp;display=swap">
+<link rel="stylesheet" href="CSS/principal.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="logo" href="Principal.html">
+        <span aria-hidden="true">></span> SOFTDISTA
+    </a>
+    <a href="Principal.html"> Volver al inicio
+    </a>
+</header>
+<main class="acceso">
+    <div class="panel">
+        <aside>
+            <img src="Imagenes/Modista.png" alt="Modista cosiendo tela azul en una máquina de coser">
+            <h2>Tus datos, listos para la próxima puntada.</h2>
+            <p>Una cuenta exclusiva para clientes del taller de modistería.</p>
+        </aside>
+        <div class="lado">
+            <p class="etiqueta">REGISTRO DE CLIENTES</p>
+            <h1>Crea tu cuenta en Softdista</h1>
+            <p>Regístrate para mantener tu información de cliente organizada</p>
+            <form data-ok="Cuenta creada (demostración).">
+                <fieldset>
+                    <legend>Información personal</legend>
+                    <div class="campo">
+                        <label for="nombres">Nombres *</label>
+                        <span>
+                            <input id="nombres" name="nombres" type="text" placeholder="Ej. Mariana" required >
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Apellidos *</label>
+                        <span>
+                            <input id="apellidos" name="apellidos" type="text" placeholder="Ej. Herrera" required >
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="cedula">Número de cédula *</label>
+                        <span>
+                            <input id="cedula" name="cedula" type="text" placeholder="10 dígitos" required inputmode="numeric" pattern="[0-9]{10}">
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Número de teléfono *</label>
+                        <span>
+                            <input id="telefono" name="telefono" type="tel" placeholder="Ej. 0991234567" required pattern="[0-9]{10}">
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico *</label>
+                        <span>
+                            <input id="correo" name="correo" type="email" placeholder="nombre@ejemplo.com" required >
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="direccion">Dirección *</label>
+                        <span>
+                            <input id="direccion" name="direccion" type="text" placeholder="Calle y número" required >
+                        </span>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Credenciales de acceso</legend>
+                    <div class="ancho">
+                        <div class="campo">
+                            <label for="usuario">Nombre de usuario *</label>
+                            <span>
+                                <input id="usuario" name="usuario" type="text" placeholder="Tu nombre de usuario" required >
+                            </span>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="clave">Contraseña *</label>
+                        <span>
+                            <input id="clave" name="clave" type="password" placeholder="Mínimo 8 caracteres" required minlength="8">
+                            <button type="button" class="ver" data-ver="clave" aria-label="Mostrar contraseña" aria-pressed="false">👁</button>
+                        </span>
+                    </div>
+                    <div class="campo">
+                        <label for="confirmar">Confirmar contraseña *</label>
+                        <span>
+                            <input id="confirmar" name="confirmar" type="password" placeholder="Repite tu contraseña" required minlength="8">
+                            <button type="button" class="ver" data-ver="confirmar" aria-label="Mostrar confirmar contraseña" aria-pressed="false">👁</button>
+                        </span>
+                    </div>
+                </fieldset>
+                <label class="check">
+                    <input type="checkbox" name="terminos" required> Acepto los términos y condiciones
+                </label>
+                <details>
+                    <summary>Leer términos</summary>
+                    Prototipo académico: no se guardan tus datos.
+                </details>
+                <button class="boton">Crear mi cuenta →</button>
+                <output></output>
+            </form>
+            <p>¿Ya tienes una cuenta? <a href="InicioSesion.html">Inicia sesión</a></p>
+            <p class="nota">Prototipo académico. Usa datos de ejemplo.</p>
+        </div>
+    </div>
+</main>
+</body>
+</html>
