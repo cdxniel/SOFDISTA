@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prendas | Softdista</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Manrope:wght@800&amp;display=swap">
+    <link rel="stylesheet" href="CSS/prendas.css">
+    <script src="prendas.js" defer></script>
+</head>
+<body data-clave="prendas" data-uno="prenda">
+    <header>
+        <a class="logo" href="Prendas.html"><span aria-hidden="true">✂</span> SOFTDISTA</a>
+        <nav aria-label="Módulos">
+            <a href="Prendas.html" aria-current="page">Prendas</a>
+        </nav>
+    </header>
+    <main class="modulo">
+        <p class="etiqueta">GESTIÓN DE PRENDAS</p>
+        <h1>Prendas</h1>
+        <p>Registra cada prenda y actualiza su estado hasta la entrega.</p>
+        <div class="gestion">
+            <div class="tarjeta">
+                <div class="barra">
+                    <input type="search" id="buscar" placeholder="Buscar prenda..." aria-label="Buscar prenda">
+                    <button type="button" class="boton" id="nuevo">Añadir prenda</button>
+                </div>
+                <div class="tabla">
+                    <table>
+                        <thead><tr><th data-c="cliente">Cliente</th><th data-c="estado">Estado</th><th data-c="tipo">Tipo</th><th data-c="color">Color</th><th data-c="medidas">Medidas</th><th data-c="descripcion">Descripción</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <p id="total" role="status"></p>
+            </div>
+            <div class="tarjeta">
+                <form class="ficha">
+                    <h2>Detalles de la prenda</h2>
+                <div class="campo ancho">
+                    <label for="cliente">Cliente *</label>
+                    <input type="text" id="cliente" name="cliente" required>
+                </div>
+                <div class="campo">
+                    <label for="tipo">Tipo *</label>
+                    <select id="tipo" name="tipo" required><option value="">Seleccionar</option><option>Blusa</option><option>Camisa</option><option>Pantalón</option><option>Falda</option><option>Vestido</option><option>Uniforme</option><option>Otro</option></select>
+                </div>
+                <div class="campo">
+                    <label for="estado">Estado *</label>
+                    <select id="estado" name="estado" required><option value="">Seleccionar</option><option>Pendiente</option><option>En corte</option><option>En confección</option><option>En ajustes</option><option>Terminada</option><option>Entregada</option></select>
+                </div>
+                <div class="campo">
+                    <label for="color">Color *</label>
+                    <input type="text" id="color" name="color" required>
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha de registro</label>
+                    <input type="date" id="fecha" name="fecha" >
+                </div>
+                <div class="campo ancho">
+                    <label for="medidas">Medidas</label>
+                    <input type="text" id="medidas" name="medidas" placeholder="Busto 90, cintura 70, cadera 95 cm">
+                </div>
+                <div class="campo ancho">
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion"  rows="3"></textarea>
+                </div>
+                <div class="campo ancho">
+                    <label for="foto">Diseño o modelo</label>
+                    <input type="file" id="foto" accept="image/*">
+                    <img id="vista" alt="Diseño de la prenda" hidden>
+                </div>
+                    <button class="boton" id="guardar">Guardar</button>
+                    <button type="button" class="boton peligro" id="eliminar" disabled>Eliminar</button>
+                    <output class="ancho"></output>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <a class="logo" href="Prendas.html" style="color:#fff"><span aria-hidden="true">✂</span> SOFTDISTA</a>
+            <p>Sistema de gestión para talleres de modistería, del primer pedido a la última puntada.</p>
+        </div>
+        <div>
+            <h2>Módulos</h2>
+            <p><a href="Prendas.html">Prendas</a></p>
+        </div>
+        <div>
+            <h2>Contacto de ejemplo</h2>
+            <p>contacto@softdista.example</p>
+        </div>
+        <p class="copia">2026 Softdista. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
